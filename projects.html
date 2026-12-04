@@ -23,9 +23,10 @@
       <div class="project-detail-layout">
         <img class="project-detail-image" src="ai-inference.png" alt="AI Inference Service architecture diagram" loading="lazy">
         <div class="project-detail-copy">
-          <p>This project is a backend service prototype for AI inference, with a focus on handling requests through a REST API. It consists of request validation, concurrent request handling, and automated testing. The current prototype uses mock LLM responses to demonstrate API behavior and concurrency control.</p>
-          <p>I worked on developing API endpoints, validating incoming requests, and managing concurrent requests, which allow the project to demonstrate how an inference service can organize and process client requests.</p>
-          <p>Making this prototype helped me improve my backend development skills and explore reliability concerns in AI service design.</p>
+          <p class="project-skills"><span class="project-skills-label">Skills Used:</span> Python · FastAPI · Pydantic · REST APIs · Concurrency Control · pytest</p>
+          <p>This project is a backend service prototype for AI inference, with a focus on handling requests through a REST API. It consists of request validation, concurrent request handling, and automated testing. The current prototype uses mock LLM responses to demonstrate API behavior and concurrency control. The main purpose of this project is to demonstrate how an AI service handles invalid input and processing failures in addition to returning responses.</p>
+          <p>In this project, I used FastAPI and Pydantic to implement API endpoints and validate incoming requests. I also managed concurrent requests. These components allow the project to demonstrate how an inference service can organize and process client requests.</p>
+          <p>I ran tests covering the health endpoint response, successful generation and usage accounting, and rejection of missing or whitespace-only prompts. All of these tests passed. This project gave me more experience in backend development and helped me explore reliability concerns in AI service design.</p>
           <a class="github-button" href="https://github.com/andychou1215-wq/FastAPI"
              target="_blank" rel="noopener noreferrer">View on GitHub</a>
         </div>
@@ -34,24 +35,27 @@
     <section id="image-editor" class="project-detail" aria-labelledby="image-editor-title">
       <h2 id="image-editor-title">Image Processing Tool (ImageEditor)</h2>
       <div class="project-detail-layout">
-        <img class="project-detail-image" src="imageeditor.jpg" alt="ImageEditor before-and-after image comparison" loading="lazy">
+        <img class="project-detail-image" src="imageeditor.png" alt="ImageEditor interface" loading="lazy">
         <div class="project-detail-copy">
-          <p>ImageEditor is a C++ image-processing tool that supports image scaling, filtering, and color adjustments. The team project focuses on implementing image transformations through modular software design.</p>
-          <p>My contributions include implementing the app's resizing, filtering, and color-adjustment features and leading team meetings.</p>
-          <p>When working on this project, I learned how to develop an application from scratch and translate image-processing operations into maintainable software components.</p>
+          <p class="project-skills"><span class="project-skills-label">Skills Used:</span> C++ · Object-Oriented Programming · Modular Design · GitHub</p>
+          <p>ImageEditor is a C++ image-processing tool that supports image scaling, filtering, and color adjustments. Users can resize and rotate images, apply filters, and add text to images in this app. This team project focuses on implementing image transformations through modular software design.</p>
+          <p>In this project, I focused on implementing the text-addition feature in C++, allowing users to place text on images. I integrated this functionality into the team’s image-editing application.</p>
+          <p>After developing the application, our team manually checked its image-editing features. For example, we tested the text-addition feature by adding text to images and checking whether it appeared correctly and was readable. All of these checks passed. This project strengthened my experience in C++ and in translating image-processing operations into maintainable software components.</p>
           <a class="github-button" href="https://github.com/HaoZhu02/ImageEditor"
              target="_blank" rel="noopener noreferrer">View on GitHub</a>
         </div>
       </div>
     </section>
     <section id="trektrak" class="project-detail" aria-labelledby="trektrak-title">
-      <h2 id="trektrak-title">TrekTrak — Fitness Event Management Web Application</h2>
+      <h2 id="trektrak-title">TrekTrak: Fitness Event Management Web Application</h2>
       <div class="project-detail-layout">
-        <img class="project-detail-image" src="trektrak.jpg" alt="TrekTrak event management interface" loading="lazy">
+        <img class="project-detail-image" src="trektrak.png" alt="TrekTrak event management interface" loading="lazy">
         <div class="project-detail-copy">
+          <p class="project-skills"><span class="project-skills-label">Skills Used:</span> TypeScript · Supabase · Web Development · Feature Integration · Team Collaboration</p>
           <p>TrekTrak is a team-developed web application designed to support university fitness events. It helps event organizers manage events and supports participant engagement through a responsive interface.</p>
-          <p>My contributions focused on event creation and editing workflows and feature integration, and I also worked with teammates to connect these features with the existing application.</p>
-          <p>I gained practical experience in full-stack development, professional communication and collaboration through this project, and it taught me how to work within an unfamiliar codebase and development environment.</p>
+          <p>Originally, the organization used a pay-per-event system, which created recurring costs whenever it organized an event. Our team's solution was to develop an app as a reusable platform that could potentially reduce those costs.</p>
+          <p>In this project, I implemented the event creation and editing features on the frontend so that users could create and edit events through the app. I worked with teammates to connect these features with the existing application.</p>
+          <p>The web application ran successfully during beta testing. However, the mobile application experienced deployment issues and failed to load properly. It was not published to the app stores. I learned that being a successful software engineer requires not only coding skills but also teamwork and communication.</p>
           <a class="github-button" href="https://github.com/adulbrich/TrekTrak"
              target="_blank" rel="noopener noreferrer">View on GitHub</a>
         </div>
